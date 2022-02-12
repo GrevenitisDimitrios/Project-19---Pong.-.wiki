@@ -1,3 +1,4 @@
 Welcome to the Project-19---Pong.- wiki!
-![image](https://user-images.githubusercontent.com/99440661/153712004-c3a7c78c-e27d-478f-b507-e6c6dc7d9260.png)
+
+![Pong_Game_Test2](https://user-images.githubusercontent.com/99440661/153712346-f37a68a4-e189-4dc6-a06b-1ba004bac9a9.gif)
 
